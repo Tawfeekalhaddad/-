@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Golden Crescent of Giving -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M54,26 C43.5,26 34.5,32.5 31,42 C36.5,37 44,34 52,35 C62.5,36.5 71,45 72,55.5 C72.5,61 70.5,66 67,70 C75.5,65.5 81,56.5 81,46 C81,35 69,26 54,26 Z" />
+
+    <!-- Sustainable Sprout Leaves (Growth & Development) -->
+    <path
+        android:fillColor="#4ADE80"
+        android:pathData="M54,34 C54,34 56.5,43 51,46 C45.5,49 43,44 43,44 C43,44 45,36 54,34 Z" />
+    <path
+        android:fillColor="#86EFAC"
+        android:pathData="M54,37 C54,37 61,38 62,44 C63,50 57,51 57,51 C57,51 57,43 54,37 Z" />
+
+    <!-- Helping Hands (Charity & Aid) in Warm Gold -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M33,67 C36,65 40,64 45,64 C48,64 51,65 54,67 C57,65 60,64 63,64 C68,64 72,65 75,67 C73,72 69,76 64,78 C59,80 49,80 44,78 C39,76 35,72 33,67 Z" />
+    <path
+        android:fillColor="#D97706"
+        android:pathData="M38,73 C42,76 50,77 54,77 C58,77 66,76 70,73 C67,77 61,81 54,81 C47,81 41,77 38,73 Z" />
+
+    <!-- Pure Giving Sparkle -->
+    <path
+        android:fillColor="#FEF08A"
+        android:pathData="M54,24 L55.5,29 L60.5,30.5 L55.5,32 L54,37 L52.5,32 L47.5,30.5 L52.5,29 Z" />
+</vector>

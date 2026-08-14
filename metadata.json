@@ -1,0 +1,6 @@
+{
+  "name": "خيرر بلدنا – منصة المساعدات",
+  "description": "منظومة متكاملة لإدارة المساعدات والمستفيدين والأقسام وسجل العمليات لجمعية خيرر بلدنا للتنمية المستدامة",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
